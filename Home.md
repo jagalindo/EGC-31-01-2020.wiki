@@ -1,7 +1,7 @@
 # Enunciado del ejercicio práctico de EGC. 
 ***
 * Los alumnos que hayan decidido trabajar en la organización de las jornadas solo deberán realizar las primeras 10 preguntas.
-* Los alumnos que hayan decidido tener trabajar en la intermedio dentro de las jornadas de peso solo deberán realizar las primeras 20 preguntas.
+* Los alumnos que hayan decidido tener trabajar en la intermedio dentro de las jornadas solo deberán realizar las primeras 20 preguntas.
 * Los alumnos que hayan decidido tener exclusivamente asistir a las jornadas deberán realizar todas las preguntas.
 
 ## IMPORTANTE
@@ -9,9 +9,9 @@
 
 * Cada pregunta incorrecta no solo no suma si no que resta una pregunta correcta. 
 
-* Cada pregunta puede tener de 1 a n respuestas correctas. 
+* Cada pregunta puede tener de 1 a n respuestas correctas. Si no se desea contestar una pregunta, déjese en blanco. 
 
-## Ejecicio
+## Ejercicio
 1. "Se va a preparar un entorno de desarrollo y, entre otras cosas, se va a usar un entorno virtual de Python3 
 para crear el entorno virtualizado de Python dentro de la carpeta decideDev, ¿cómo crea el entorno virtual asociado a ese directorio?"
 
