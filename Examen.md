@@ -84,7 +84,7 @@ para crear el entorno virtualizado de Python dentro de la carpeta decideDev, ¿c
 | C  | .travis3.yml|
 | D  | .travis4.yml|
 
-8. Hay 4 ficheros .travis*.yml en la carpeta raíz, ¿cuál nos permite hacer análisis de cobertura de código?
+9. Hay 4 ficheros .travis*.yml en la carpeta raíz, ¿cuál nos permite hacer análisis de cobertura de código?
 
 |  Valor| Respuesta|
 |--------|----|
@@ -93,13 +93,51 @@ para crear el entorno virtualizado de Python dentro de la carpeta decideDev, ¿c
 | C  | .travis3.yml|
 | D  | .travis4.yml|
 
-9. ¿Cómo se puede lanzar un terminal (bash) en la aplicación desplegada en Heroku (especificando el nombre de la aplicación en la orden)?
+10. ¿Cómo se puede lanzar un terminal (bash) en la aplicación desplegada en Heroku (especificando el nombre de la aplicación en la orden)?
+|  Valor| Respuesta|
+|--------|----|
+| A  | heroku connect appname bash |
+| B  | docker run -ti appname bash |
+| C  | git:heroku appname bash |
+| D  | git heroku appname bash|
 
-10. En el repositorio hay 4 localsettings*.py en la carpeta decide, ¿cuáles son adecuados para ser usados en esta configuración local?
-11. Como podemos eliminar todos los cambios en un repositorio local. 
-12. ¿Como podemos actualizar las referencias de un repositorio git?
-13. ¿Como podriamos implementar una plantilla para nuestro commits?
+11. En el repositorio hay 4 localsettings*.py en la carpeta decide, ¿cuáles son adecuados para ser usados en esta configuración local?
+
+|  Valor| Respuesta|
+|--------|----|
+| A  | localsettings1.py |
+| B  | localsettings2.py |
+| C  | localsettings3.py |
+| D  | localsettings4.py |
+
+
+12. Como podemos eliminar todos los cambios en un repositorio local. 
+
+|  Valor| Respuesta|
+|--------|----|
+| A  | git clone |
+| B  | git reset |
+| C  | git reset --hard |
+| D  | git pick old |
+
+13. ¿Como podemos actualizar las referencias de un repositorio git?
+|  Valor| Respuesta|
+|--------|----|
+| A  | git clone |
+| B  | git fetch |
+| C  | git reset --hard |
+| D  | git update-ref |
+
+13. ¿Como podríamos implementar una plantilla para nuestro commits?
+|  Valor| Respuesta|
+|--------|----|
+| A  | actualizando el fichero ~/.gitconfig |
+| B  | actualizando ~/.gitignore |
+| C  | con un fichero de texto plano |
+
 14. ¿Cómo puede borrar todos los contenedores que ya hayan parado?
+
+
 15. Una vez levantado el docker-compose correctamente de decide, ¿cómo podemos lanzar las pruebas sobre el contenedor que  está corriendo?
 17. Una vez dentro de la carpeta docker, ¿cómo podemos levantar decide sin bloquear el terminal?
 18. Si estamos desarrollando nuevas vistas para decide. ¿Qué tecnología podemos usar?
