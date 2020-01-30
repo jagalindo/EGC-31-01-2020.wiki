@@ -130,7 +130,7 @@ para crear el entorno virtualizado de Python dentro de la carpeta decideDev, ¿c
 | C  | git reset --hard |
 | D  | git update-ref |
 
-13. ¿Como podríamos implementar una plantilla para nuestro commits?
+14. ¿Como podríamos implementar una plantilla para nuestro commits?
 
 |  Valor| Respuesta|
 |--------|----|
@@ -138,7 +138,7 @@ para crear el entorno virtualizado de Python dentro de la carpeta decideDev, ¿c
 | B  | actualizando ~/.gitignore |
 | C  | con un fichero de texto plano |
 
-14. ¿Cómo puede borrar todos los contenedores que ya hayan parado?
+15. ¿Cómo puede borrar todos los contenedores que ya hayan parado?
 
 |  Valor| Respuesta|
 |--------|----|
@@ -148,7 +148,7 @@ para crear el entorno virtualizado de Python dentro de la carpeta decideDev, ¿c
 | D  | docker container prune |
 | E  | ninguna |
 
-15. Una vez levantado el docker-compose correctamente de decide, ¿cómo podemos lanzar las pruebas sobre el contenedor que  está corriendo?
+16. Una vez levantado el docker-compose correctamente de decide, ¿cómo podemos lanzar las pruebas sobre el contenedor que  está corriendo?
 
 |  Valor| Respuesta|
 |--------|----|
@@ -162,9 +162,9 @@ para crear el entorno virtualizado de Python dentro de la carpeta decideDev, ¿c
 |  Valor| Respuesta|
 |--------|----|
 | A  | docker-compose up |
-| A  | docker-compose run |
-| A  | docker-compose build |
-| A  | ninguna |
+| B  | docker-compose run |
+| C  | docker-compose build |
+| D  | ninguna |
 
 18. Si estamos desarrollando nuevas vistas para decide. ¿Qué tecnología podemos usar?
 
@@ -184,7 +184,15 @@ para crear el entorno virtualizado de Python dentro de la carpeta decideDev, ¿c
 | C  | .travis3.yml  |
 | D  | .travis4.yml  |
 
-20. Qué orden permite lanzar un despliegue en Herku con el código actual de tu git local ya configurado para Heroku?
+20. Qué orden permite lanzar un despliegue en Heroku con el código actual de tu git local ya configurado para Heroku?
+
+|  Valor| Respuesta|
+|--------|----|
+| A  | git push heroku master|
+| B  | heroku run|
+| C  | heroku run git|
+| D | ninguna |
+
 21. ¿Como podemos cambiar los permisos de acceso a un repositorio local?
 
 |  Valor| Respuesta|
