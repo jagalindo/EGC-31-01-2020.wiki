@@ -1,4 +1,4 @@
-# Enunciado del ejercicio práctico de EGC para el turno de las 10:30. 
+# Enunciado del ejercicio práctico de EGC. 
 ***
 * Los alumnos que hayan decidido trabajar en la organización de las jornadas solo deberán realizar las primeras 10 preguntas.
 * Los alumnos que hayan decidido tener trabajar en la intermedio dentro de las jornadas de peso solo deberán realizar las primeras 20 preguntas.
@@ -8,6 +8,8 @@
 * El(los) ejercicio(s) se podrá(n) realizar desde los ordenadores de los alumnos y desde los del aula de prácticas y se permite la consulta de contenidos externos. Realice los cambios en orden secuencial. 
 
 * Cada pregunta incorrecta no solo no suma si no que resta una pregunta correcta. 
+
+* Cada pregunta puede tener de 1 a n respuestas correctas. 
 
 ## Ejecicio
 1. "Se va a preparar un entorno de desarrollo y, entre otras cosas, se va a usar un entorno virtual de Python3 
