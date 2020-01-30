@@ -157,7 +157,7 @@ para crear el entorno virtualizado de Python dentro de la carpeta decideDev, ¿c
 | A  | docker-compose run test |
 | B  | docker run -t test |
 | C  | decide-docker test manage |
-| D  | docker run -t ./manage.py test  |
+| D  | docker exec ./manage.py test  |
 
 17. Una vez dentro de la carpeta docker, ¿cómo podemos levantar decide sin bloquear el terminal?
 
@@ -177,7 +177,7 @@ para crear el entorno virtualizado de Python dentro de la carpeta decideDev, ¿c
 | C  | coverage.xml |
 | D  | unittest |
 
-19. Que fichero de travis permite executar las pruebas en las versiones 3.6 y 3.7 de python?
+19. Que fichero de travis permite ejecutar las pruebas en las versiones 3.6 y 3.3 de python?
 
 |  Valor| Respuesta|
 |--------|----|
@@ -205,7 +205,7 @@ para crear el entorno virtualizado de Python dentro de la carpeta decideDev, ¿c
 | D  | depende del sistema de archivos  |
 
 
-22. Cambie ahora el Dockerfile eliminando la última línea (“ENTRYPOINT …”) y vuelva a construir la imagen, ¿cuál es la salida esperada al hace docker run dtmp echo “bye”?
+22. Cambie ahora el Dockerfile1 eliminando la última línea (“ENTRYPOINT …”) y vuelva a construir la imagen usandolo, ¿cuál es la salida esperada al hace docker run dtmp echo “bye”?
 
 |  Valor| Respuesta|
 |--------|----|
