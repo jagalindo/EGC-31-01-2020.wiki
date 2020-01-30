@@ -32,14 +32,14 @@ para crear el entorno virtualizado de Python dentro de la carpeta decideDev, ¿c
 | D  | git push |
 | E  | ninguna |
 
-3. Dentro de la rama develop hay 1 solo commit (cb8d9a0) que deseamos traernos a la rama master, ¿qué orden de GIT ejecutaría para ello asumiendo que no vamos a encontrar conflictos?
+3. Dentro de la rama develop hay 1 solo commit (1b0158) que deseamos traernos a la rama master, ¿qué orden de GIT ejecutaría para ello asumiendo que no vamos a encontrar conflictos?
 
 |  Valor| Respuesta|
 |--------|----|
 | A  | git branch get 1cab297|
 | B  | git fetch && git update |
 | C  | git get from develop in 263cf29 |
-| D  | git checkout master; git cherry-pick cb8d9a0|
+| D  | git checkout master; git cherry-pick 1b0158|
 | E  | git cherry-pick --continue|
 
 4. Hay varias incidencias creadas. Indique cuales de ellas no siguen las buenas prácticas de una incidencia con mensaje bien formado. 
