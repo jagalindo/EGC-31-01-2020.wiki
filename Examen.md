@@ -1,6 +1,6 @@
 # Enunciado del ejercicio práctico de EGC para el turno de las 10:30. 
 ***
-* Los alumnos que hayan decidido tener trabajar en la organización de las jornadas de peso solo deberán realizar las primeras 10 preguntas.
+* Los alumnos que hayan decidido trabajar en la organización de las jornadas solo deberán realizar las primeras 10 preguntas.
 * Los alumnos que hayan decidido tener trabajar en la intermedio dentro de las jornadas de peso solo deberán realizar las primeras 20 preguntas.
 * Los alumnos que hayan decidido tener exclusivamente asistir a las jornadas deberán realizar todas las preguntas.
 
