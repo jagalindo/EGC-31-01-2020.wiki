@@ -15,12 +15,12 @@
 para crear el entorno virtualizado de Python dentro de la carpeta decideDev, ¿cómo crea el entorno virtual asociado a ese directorio?"
 
 
-| Implicación/Grupo | G1 |
+|  Valor| Respuesta|
 |-------------------|----|
-| A  | 10 |
-| B  | 15 |
-| C  | 20 |
-| D  | 20 |
+| A  | virtualenv nombre_de_tu_entorno -p python3 |
+| B  | virtualenv nombre_de_tu_entorno |
+| C  | source nombre_entorno_virtual |
+| D  | source deactivate|
 
 2. ¿Como crearía un fork desde la linea de comandos?
 Dentro de la rama develop hay 1 solo commit (cb8d9a0) que deseamos traernos a la rama master, ¿qué orden de GIT ejecutaría para ello?
