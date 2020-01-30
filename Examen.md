@@ -94,6 +94,7 @@ para crear el entorno virtualizado de Python dentro de la carpeta decideDev, ¿c
 | D  | .travis4.yml|
 
 10. ¿Cómo se puede lanzar un terminal (bash) en la aplicación desplegada en Heroku (especificando el nombre de la aplicación en la orden)?
+
 |  Valor| Respuesta|
 |--------|----|
 | A  | heroku connect appname bash |
@@ -121,6 +122,7 @@ para crear el entorno virtualizado de Python dentro de la carpeta decideDev, ¿c
 | D  | git pick old |
 
 13. ¿Como podemos actualizar las referencias de un repositorio git?
+
 |  Valor| Respuesta|
 |--------|----|
 | A  | git clone |
@@ -129,6 +131,7 @@ para crear el entorno virtualizado de Python dentro de la carpeta decideDev, ¿c
 | D  | git update-ref |
 
 13. ¿Como podríamos implementar una plantilla para nuestro commits?
+
 |  Valor| Respuesta|
 |--------|----|
 | A  | actualizando el fichero ~/.gitconfig |
