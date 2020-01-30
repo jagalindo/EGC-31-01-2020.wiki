@@ -9,6 +9,8 @@
 
 * Cada pregunta puede tener de 1 a n respuestas correctas. Si no se desea contestar una pregunta, déjese en blanco. 
 
+* Cada tres preguntas incorrectas resta una correcta
+
 ## Ejercicio
 1. "Se va a preparar un entorno de desarrollo y, entre otras cosas, se va a usar un entorno virtual de Python3 ¿cómo crea el entorno virtual asociado a ese directorio?"
 
