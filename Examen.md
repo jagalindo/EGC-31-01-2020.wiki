@@ -166,18 +166,111 @@ para crear el entorno virtualizado de Python dentro de la carpeta decideDev, ¿c
 | A  | docker-compose build |
 | A  | ninguna |
 
-
 18. Si estamos desarrollando nuevas vistas para decide. ¿Qué tecnología podemos usar?
+
+|  Valor| Respuesta|
+|--------|----|
+| A  | selenium |
+| B  | flask |
+| C  | coverage.xml |
+| D  | unittest |
+
 19. Que fichero de travis permite executar las pruebas en las versiones 3.6 y 3.7 de python?
+
+|  Valor| Respuesta|
+|--------|----|
+| A  | .travis1.yml |
+| B  | .travis2.yml  |
+| C  | .travis3.yml  |
+| D  | .travis4.yml  |
+
 20. Qué orden permite lanzar un despliegue en Herku con el código actual de tu git local ya configurado para Heroku?
 21. ¿Como podemos cambiar los permisos de acceso a un repositorio local?
+
+|  Valor| Respuesta|
+|--------|----|
+| A  | git chmod |
+| B  | chmod XYZ ruta_al_repo  |
+| C  | forkeandolo  |
+| D  | depende del sistema de archivos  |
+
+
 22. Cambie ahora el Dockerfile eliminando la última línea (“ENTRYPOINT …”) y vuelva a construir la imagen, ¿cuál es la salida esperada al hace docker run dtmp echo “bye”?
+
+|  Valor| Respuesta|
+|--------|----|
+| A  |hello bye |
+| B  |hello|
+| C  | bye|
+| D  | ninguna|
+
 23. ¿Como podemos montar el directorio $home/decide en la carpeta /opt del contenedor?
-24. ¿Qué BASEURL es necesaria especificar para que decide funcione en Heroku?
-24. Partiendo del docker-compose2.yml, ¿qué cambios hay que hacer para que los cambios que se hagan en la carpeta “decide” local tengan efecto en el contenedor sin tener que reiniciarlo?
-25. ¿Cuál es el comportamiento esperado en Travis si se elimina el bloque “before_script” del los ficheros .travis.yml de decide?
+
+|  Valor| Respuesta|
+|--------|----|
+| A  |docker -v $home/decide:/opt|
+| B  |docker -v /opt:$home/decide|
+| C  |docker -p $home/decide:/opt|
+| D  |docker -p /opt:$home/decide|
+
+24. ¿Qué BASEURL es necesaria especificar en el localsettgins para que decide funcione en Heroku?
+
+|  Valor| Respuesta|
+|--------|----|
+| A  |ninguna|
+| B  |la de la app que he creado con heroku create|
+| C  |localhost|
+
+25. Partiendo del docker-compose2.yml, ¿qué cambios hay que hacer para que los cambios que se hagan en la carpeta “decide” local tengan efecto en el contenedor sin tener que reiniciarlo?
+
+|  Valor| Respuesta|
+|--------|----|
+| A  |En el servicio “web”, añadir un volumen “$PWD/..:/app”|
+| B  |En el servicio “web”, cambiar el “build” a “../”|
+| C  |En los volúmenes, añadir un volumen “código” con “name: decide_code”|
+| D  |En el servicio “web”, cambiar la imagen a “../decide”|
+
+26. ¿Cuál es el comportamiento esperado en Travis si se elimina el bloque “before_script” del los ficheros .travis.yml de decide?
+
+|  Valor| Respuesta|
+|--------|----|
+| A  |Fallará al instalar requisitos |
+| B  |Fallará al correr las pruebas |
+| C  |Ninguna diferencia |
+| D  |Falla al no entender el .travis.yml |
+ 
 27. Que cambios tendríamos que hacer en el docker compose para que decide usase MariaDB en vez de postgressql
-28. ¿Que orden es necesaria para integrar travis y heroku?
+
+|  Valor| Respuesta|
+|--------|----|
+| A  | especificar la imagen de la base de datos |
+| B  | modificar el localsettings para que usara MariaDB|
+| C  | no se puede, ya que no hay drivers de Mariadb para django |
+
+28. ¿Cómo podemos integrar travis y heroku?
+
+|  Valor| Respuesta|
+|--------|----|
+| A  | añadiendo la api key de heroku en travis |
+| B  | travis encrypt $(heroku auth:token) --add deploy.api_key |
+| C  | añadiento la api key de travis a heroku |
+| D  | ninguna |
+
 29. Partiendo del fichero coverage.xml. Como podemos hacer que solo se de por buena una cobertura del 80% en travis
+
+|  Valor| Respuesta|
+|--------|----|
+| A  | directamente en codacy podemos configurar la cobertura que aceptamos |
+| B  | ninguna |
+| C  | analizando el fichero coverage.xml  |
+| D  | con la herramienta sed de unix sobre el coverage.xml |
+
+
 30. Que acciones podríamos seguir para evitar que decide de un error de timeout a la hora de votar en heroku
 
+|  Valor| Respuesta|
+|--------|----|
+| A  | aumentar la potencia de la máquina remota |
+| B  | implementar elgamal con 64 bits |
+| C  | implementar otro sistema de cifrado menos costoso computacionalmente  |
+| D  | aumentar el tiempo de espera de la cabecera http  |
