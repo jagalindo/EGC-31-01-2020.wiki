@@ -9,11 +9,9 @@
 
 * Cada pregunta incorrecta no solo no suma si no que resta una pregunta correcta. 
 
-
 ## Ejecicio A
 1. "Se va a preparar un entorno de desarrollo y, entre otras cosas, se va a usar un entorno virtual de Python3 
 para crear el entorno virtualizado de Python dentro de la carpeta decideDev, ¿cómo crea el entorno virtual asociado a ese directorio?"
-
 
 |  Valor| Respuesta|
 |--------|----|
@@ -30,15 +28,73 @@ para crear el entorno virtualizado de Python dentro de la carpeta decideDev, ¿c
 | B  | git clone |
 | C  | git reset --hard |
 | D  | git push |
+| E  | ninguna |
 
-3. Dentro de la rama develop hay 1 solo commit (cb8d9a0) que deseamos traernos a la rama master, ¿qué orden de GIT ejecutaría para ello?
-3. Hay varias incidencias creadas. Indique cuales de ellas no siguen las buenas prácticas de una incidencia con mensaje bien formado.
-4. Identifique los commits que no siguen las buenas prácticas de entre los creados en el fork.
-5. ¿Que linea deberíamos de cambiar para hacer que la imaen base sea ubuntu 18.06? 
-6. Hay 4 docker-compose*.yml, ¿cuáles mantienen el contenido de la base de datos aunque se cierre el contenedor?
-7. Hay 4 ficheros .travis*.yml en la carpeta raíz, ¿cuáles de ellos permite lanzar las pruebas de decide en varias versiones de python?
-8. Hay 4 ficheros .travis*.yml en la carpeta raíz, ¿cuál nos permite hacer analisis de cobertura de código?
+3. Dentro de la rama develop hay 1 solo commit (cb8d9a0) que deseamos traernos a la rama master, ¿qué orden de GIT ejecutaría para ello asumiendo que no vamos a encontrar conflictos?
+
+|  Valor| Respuesta|
+|--------|----|
+| A  | git branch get 1cab297|
+| B  | git fetch && git update |
+| C  | git get from develop in 263cf29 |
+| D  | git checkout master; git cherry-pick cb8d9a0|
+| E  | git cherry-pick --continue|
+
+4. Hay varias incidencias creadas. Indique cuales de ellas no siguen las buenas prácticas de una incidencia con mensaje bien formado. 
+
+|  Valor| Respuesta|
+|--------|----|
+| A  | #1 |
+| B  | #2 |
+| C  | #3 |
+| D  | #4 |
+
+5. Identifique los commits que no siguen las buenas prácticas de entre los creados en el repositorio.
+
+|  Valor| Respuesta|
+|--------|----|
+| A  | 3078fd3 |
+| B  | 3080fd3 |
+| C  | 18ba619 |
+| D  | 302fc3c |
+
+6. ¿Que linea deberíamos de cambiar para hacer que la imagen base de docker sea ubuntu 18.06? 
+
+|  Valor| Respuesta|
+|--------|----|
+| A  | from python:alpine |
+| B  | WORKDIR /app|
+| C  | from ubuntu:alpine|
+
+7. Hay 4 docker-compose*.yml, ¿cuáles mantienen el contenido de la base de datos aunque se cierre el contenedor?
+
+|  Valor| Respuesta|
+|--------|----|
+| A  | docker-compose1.yml |
+| B  | docker-compose2.yml|
+| C  | docker-compose3.yml|
+| D  | docker-compose4.yml|
+
+8. Hay 4 ficheros .travis*.yml en la carpeta raíz, ¿cuáles de ellos permite lanzar las pruebas de decide en varias versiones de python?
+
+|  Valor| Respuesta|
+|--------|----|
+| A  | .travis1.yml |
+| B  | .travis2.yml|
+| C  | .travis3.yml|
+| D  | .travis4.yml|
+
+8. Hay 4 ficheros .travis*.yml en la carpeta raíz, ¿cuál nos permite hacer análisis de cobertura de código?
+
+|  Valor| Respuesta|
+|--------|----|
+| A  | .travis1.yml |
+| B  | .travis2.yml|
+| C  | .travis3.yml|
+| D  | .travis4.yml|
+
 9. ¿Cómo se puede lanzar un terminal (bash) en la aplicación desplegada en Heroku (especificando el nombre de la aplicación en la orden)?
+
 10. En el repositorio hay 4 localsettings*.py en la carpeta decide, ¿cuáles son adecuados para ser usados en esta configuración local?
 11. Como podemos eliminar todos los cambios en un repositorio local. 
 12. ¿Como podemos actualizar las referencias de un repositorio git?
@@ -58,5 +114,5 @@ para crear el entorno virtualizado de Python dentro de la carpeta decideDev, ¿c
 27. Que cambios tendríamos que hacer en el docker compose para que decide usase MariaDB en vez de postgressql
 28. ¿Que orden es necesaria para integrar travis y heroku?
 29. Partiendo del fichero coverage.xml. Como podemos hacer que solo se de por buena una cobertura del 80% en travis
-30. Que acciones podríamos seguir para evitar que decide de un errror de timeout a la hora de votar en heroku
+30. Que acciones podríamos seguir para evitar que decide de un error de timeout a la hora de votar en heroku
 
