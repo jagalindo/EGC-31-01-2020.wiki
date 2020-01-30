@@ -13,6 +13,8 @@
 ## Ejecicio A
 1. "Se va a preparar un entorno de desarrollo y, entre otras cosas, se va a usar un entorno virtual de Python3 
 para crear el entorno virtualizado de Python dentro de la carpeta decideDev, ¿cómo crea el entorno virtual asociado a ese directorio?"
+
+
 | Implicación/Grupo | G1 |
 |-------------------|----|
 | A  | 10 |
