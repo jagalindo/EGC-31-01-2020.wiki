@@ -140,9 +140,33 @@ para crear el entorno virtualizado de Python dentro de la carpeta decideDev, ¿c
 
 14. ¿Cómo puede borrar todos los contenedores que ya hayan parado?
 
+|  Valor| Respuesta|
+|--------|----|
+| A  | docker container rm -r all |
+| B  | docker remove container -s |
+| C  | docker container remove -s |
+| D  | docker container prune |
+| E  | ninguna |
 
 15. Una vez levantado el docker-compose correctamente de decide, ¿cómo podemos lanzar las pruebas sobre el contenedor que  está corriendo?
+
+|  Valor| Respuesta|
+|--------|----|
+| A  | docker-compose run test |
+| B  | docker run -t test |
+| C  | decide-docker test manage |
+| D  | docker run -t ./manage.py test  |
+
 17. Una vez dentro de la carpeta docker, ¿cómo podemos levantar decide sin bloquear el terminal?
+
+|  Valor| Respuesta|
+|--------|----|
+| A  | docker-compose up |
+| A  | docker-compose run |
+| A  | docker-compose build |
+| A  | ninguna |
+
+
 18. Si estamos desarrollando nuevas vistas para decide. ¿Qué tecnología podemos usar?
 19. Que fichero de travis permite executar las pruebas en las versiones 3.6 y 3.7 de python?
 20. Qué orden permite lanzar un despliegue en Herku con el código actual de tu git local ya configurado para Heroku?
