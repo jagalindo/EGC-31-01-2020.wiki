@@ -7,13 +7,10 @@
 ## IMPORTANTE
 * El(los) ejercicio(s) se podrá(n) realizar desde los ordenadores de los alumnos y desde los del aula de prácticas y se permite la consulta de contenidos externos. Realice los cambios en orden secuencial. 
 
-* Cada pregunta incorrecta no solo no suma si no que resta una pregunta correcta. 
-
 * Cada pregunta puede tener de 1 a n respuestas correctas. Si no se desea contestar una pregunta, déjese en blanco. 
 
 ## Ejercicio
-1. "Se va a preparar un entorno de desarrollo y, entre otras cosas, se va a usar un entorno virtual de Python3 
-para crear el entorno virtualizado de Python ¿cómo crea el entorno virtual asociado a ese directorio?"
+1. "Se va a preparar un entorno de desarrollo y, entre otras cosas, se va a usar un entorno virtual de Python3 ¿cómo crea el entorno virtual asociado a ese directorio?"
 
 |  Valor| Respuesta|
 |--------|----|
