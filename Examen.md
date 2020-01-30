@@ -13,6 +13,12 @@
 ## Ejecicio A
 1. "Se va a preparar un entorno de desarrollo y, entre otras cosas, se va a usar un entorno virtual de Python3 
 para crear el entorno virtualizado de Python dentro de la carpeta decideDev, ¿cómo crea el entorno virtual asociado a ese directorio?"
+
+| A  | 10 |
+| B  | 15 |
+| C  | 20 |
+| D  | 20 |
+
 2. ¿Como crearía un fork desde la linea de comandos?
 Dentro de la rama develop hay 1 solo commit (cb8d9a0) que deseamos traernos a la rama master, ¿qué orden de GIT ejecutaría para ello?
 3. Hay varias incidencias creadas. Indique cuales de ellas no siguen las buenas prácticas de una incidencia con mensaje bien formado.
