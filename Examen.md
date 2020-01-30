@@ -1,0 +1,45 @@
+# Enunciado del ejercicio práctico de EGC para el turno de las 10:30. 
+***
+* Los alumnos que hayan decidido tener trabajar en la organización de las jornadas de peso solo deberán realizar las primeras 10 preguntas.
+* Los alumnos que hayan decidido tener trabajar en la intermedio dentro de las jornadas de peso solo deberán realizar las primeras 20 preguntas.
+* Los alumnos que hayan decidido tener exclusivamente asistir a las jornadas deberán realizar todas las preguntas.
+
+## IMPORTANTE
+* El(los) ejercicio(s) se podrá(n) realizar desde los ordenadores de los alumnos y desde los del aula de prácticas y se permite la consulta de contenidos externos. Realice los cambios en orden secuencial. 
+
+* Cada pregunta incorrecta no solo no suma si no que resta una pregunta correcta. 
+
+
+## Ejecicio A
+1. "Se va a preparar un entorno de desarrollo y, entre otras cosas, se va a usar un entorno virtual de Python3 
+para crear el entorno virtualizado de Python dentro de la carpeta decideDev, ¿cómo crea el entorno virtual asociado a ese directorio?"
+2. ¿Como crearía un fork desde la linea de comandos?
+Dentro de la rama develop hay 1 solo commit (cb8d9a0) que deseamos traernos a la rama master, ¿qué orden de GIT ejecutaría para ello?
+3. Hay varias incidencias creadas. Indique cuales de ellas no siguen las buenas prácticas de una incidencia con mensaje bien formado.
+4. Identifique los commits que no siguen las buenas prácticas de entre los creados en el fork.
+5. ¿Que linea deberíamos de cambiar para hacer que la imaen base sea ubuntu 18.06? 
+6. Hay 4 docker-compose*.yml, ¿cuáles mantienen el contenido de la base de datos aunque se cierre el contenedor?
+7. Hay 4 ficheros .travis*.yml en la carpeta raíz, ¿cuáles de ellos permite lanzar las pruebas de decide en varias versiones de python?
+8. Hay 4 ficheros .travis*.yml en la carpeta raíz, ¿cuál nos permite hacer analisis de cobertura de código?
+9. ¿Cómo se puede lanzar un terminal (bash) en la aplicación desplegada en Heroku (especificando el nombre de la aplicación en la orden)?
+10. En el repositorio hay 4 localsettings*.py en la carpeta decide, ¿cuáles son adecuados para ser usados en esta configuración local?
+11. Como podemos eliminar todos los cambios en un repositorio local. 
+12. ¿Como podemos actualizar las referencias de un repositorio git?
+13. ¿Como podriamos implementar una plantilla para nuestro commits?
+14. ¿Cómo puede borrar todos los contenedores que ya hayan parado?
+15. Una vez levantado el docker-compose correctamente de decide, ¿cómo podemos lanzar las pruebas sobre el contenedor que  está corriendo?
+17. Una vez dentro de la carpeta docker, ¿cómo podemos levantar decide sin bloquear el terminal?
+18. Si estamos desarrollando nuevas vistas para decide. ¿Qué tecnología podemos usar?
+19. Que fichero de travis permite executar las pruebas en las versiones 3.6 y 3.7 de python?
+20. Qué orden permite lanzar un despliegue en Herku con el código actual de tu git local ya configurado para Heroku?
+21. ¿Como podemos cambiar los permisos de acceso a un repositorio local?
+22. Cambie ahora el Dockerfile eliminando la última línea (“ENTRYPOINT …”) y vuelva a construir la imagen, ¿cuál es la salida esperada al hace docker run dtmp echo “bye”?
+23. ¿Como podemos montar el directorio $home/decide en la carpeta /opt del contenedor?
+24. ¿Qué BASEURL es necesaria especificar para que decide funcione en Heroku?
+24. Partiendo del docker-compose2.yml, ¿qué cambios hay que hacer para que los cambios que se hagan en la carpeta “decide” local tengan efecto en el contenedor sin tener que reiniciarlo?
+25. ¿Cuál es el comportamiento esperado en Travis si se elimina el bloque “before_script” del los ficheros .travis.yml de decide?
+27. Que cambios tendríamos que hacer en el docker compose para que decide usase MariaDB en vez de postgressql
+28. ¿Que orden es necesaria para integrar travis y heroku?
+29. Partiendo del fichero coverage.xml. Como podemos hacer que solo se de por buena una cobertura del 80% en travis
+30. Que acciones podríamos seguir para evitar que decide de un errror de timeout a la hora de votar en heroku
+
