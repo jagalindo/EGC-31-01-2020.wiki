@@ -16,14 +16,22 @@ para crear el entorno virtualizado de Python dentro de la carpeta decideDev, ¿c
 
 
 |  Valor| Respuesta|
-|-------------------|----|
+|--------|----|
 | A  | virtualenv nombre_de_tu_entorno -p python3 |
 | B  | virtualenv nombre_de_tu_entorno |
 | C  | source nombre_entorno_virtual |
-| D  | source deactivate|
+| D  | python3 -m venv nombre_entorno_virtual |
 
 2. ¿Como crearía un fork desde la linea de comandos?
-Dentro de la rama develop hay 1 solo commit (cb8d9a0) que deseamos traernos a la rama master, ¿qué orden de GIT ejecutaría para ello?
+
+|  Valor| Respuesta|
+|--------|----|
+| A  | git fork |
+| B  | git clone |
+| C  | git reset --hard |
+| D  | git push |
+
+3. Dentro de la rama develop hay 1 solo commit (cb8d9a0) que deseamos traernos a la rama master, ¿qué orden de GIT ejecutaría para ello?
 3. Hay varias incidencias creadas. Indique cuales de ellas no siguen las buenas prácticas de una incidencia con mensaje bien formado.
 4. Identifique los commits que no siguen las buenas prácticas de entre los creados en el fork.
 5. ¿Que linea deberíamos de cambiar para hacer que la imaen base sea ubuntu 18.06? 
