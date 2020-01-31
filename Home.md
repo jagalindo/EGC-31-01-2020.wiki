@@ -101,7 +101,7 @@
 | A  | heroku connect appname bash |
 | B  | docker run -ti appname bash |
 | C  | git:heroku appname bash |
-| D  | heroku run -a $(HerokuAppName) bash|
+| D  | heroku run -a $HerokuAppName bash|
 
 11. En el repositorio hay 4 localsettings*.py en la carpeta decide, ¿cuáles son adecuados para ser usados en esta configuración local?
 
